@@ -2,10 +2,10 @@ export type Lang = 'en' | 'vi'
 
 /** Thay các giá trị này trước khi đưa web lên production. */
 export const CONFIG = {
-  appName: 'GPS Camera',
+  appName: 'GCamera',
   contactEmail: 'cindypittman597304@gmail.com',
   contactPhone: '+84385514788',
-  lastUpdated: '2026-11-25',
+  lastUpdated: '2026-12-09',
 }
 
 export interface Section {
@@ -43,7 +43,7 @@ const en: Content = {
     'No account or sign-in. We do not collect your name, email or phone number.',
     'Your photos and videos stay on your device, in your Photos library.',
     'Your location is used only to print the address, coordinates, map and weather on your pictures.',
-    'We do not sell your personal data, and the app has no ads and no in-app purchases.',
+    'No ads, and we do not sell your data. Premium is an optional subscription paid through Apple; we never see your card or Apple Account.',
   ],
   tocTitle: 'Contents',
   contactLabel: 'Contact',
@@ -58,7 +58,7 @@ const en: Content = {
       id: 'intro',
       title: 'Introduction',
       paragraphs: [
-        'GPS Camera ("the app", "we") is an iPhone app that adds a stamp to your photos and videos: address, coordinates, date and time, a map and weather. This policy explains what information the app handles, why, and the choices you have.',
+        'GCamera ("the app", "we") is an iPhone app that adds a stamp to your photos and videos: address, coordinates, date and time, a map and weather. This policy explains what information the app handles, why, and the choices you have.',
         'By using the app you agree to this policy. If you do not agree, please do not use the app.',
       ],
     },
@@ -82,13 +82,17 @@ const en: Content = {
           'Settings and preferences',
           'Your choices (such as the selected template, units and manual location) are kept on your device.',
         ],
+        [
+          'Purchases',
+          'If you subscribe to GCamera Premium, the app reads your subscription status (plan, renewal or expiry date) from the App Store on your device to unlock Premium features. A small marker in the iOS Keychain on your device records whether you have used your one free save, so it is kept if you reinstall the app. Nothing about your purchase is sent to us.',
+        ],
       ],
     },
     {
       id: 'not-collected',
       title: 'What we do not collect',
       paragraphs: [
-        'We do not run servers that receive your photos, videos or location history. We do not ask for your name, email or phone number. The app has no advertising and no third-party analytics or tracking tools, and it does not track you across other apps or websites.',
+        'We do not run servers that receive your photos, videos or location history. We do not ask for your name, email or phone number, and we never receive your payment details. The app has no advertising and no third-party analytics or tracking tools, and it does not track you across other apps or websites.',
       ],
     },
     {
@@ -97,6 +101,7 @@ const en: Content = {
       items: [
         ['Create the stamp', 'Location, time and weather are drawn onto your photo or video.'],
         ['Provide features', 'Saving to Photos, templates, manual location and your preferences.'],
+        ['Unlock Premium', 'Check your subscription status with the App Store to turn Premium features on or off.'],
       ],
     },
     {
@@ -109,6 +114,10 @@ const en: Content = {
         [
           'Apple (Maps, location and geocoding)',
           'To turn coordinates into an address and show a map, the app uses Apple frameworks. Apple may process the coordinates for this purpose.',
+        ],
+        [
+          'Apple (App Store purchases)',
+          'Subscriptions are bought, renewed, cancelled and refunded through your Apple Account. Apple processes the payment under its own privacy policy and shares only the purchase status with the app.',
         ],
         [
           'Open-Meteo (weather)',
@@ -140,11 +149,15 @@ const en: Content = {
       items: [
         [
           'Permissions',
-          'You can allow or withdraw access to Location, Camera, Microphone and Photos at any time in iOS Settings > GPS Camera. Some features will not work without them.',
+          'You can allow or withdraw access to Location, Camera, Microphone and Photos at any time in iOS Settings > GCamera. Some features will not work without them.',
         ],
         [
           'Manual location',
           'In the Menu you can use a place you choose on the map, or return to your current location.',
+        ],
+        [
+          'Subscription',
+          'Manage or cancel GCamera Premium at any time in iOS Settings > your name > Subscriptions. Deleting the app does not cancel a subscription.',
         ],
         [
           'Delete data',
@@ -194,7 +207,7 @@ const vi: Content = {
     'Không cần tài khoản hay đăng nhập. Chúng tôi không thu thập tên, email hay số điện thoại.',
     'Ảnh và video của bạn nằm trên máy, trong thư viện Ảnh.',
     'Vị trí chỉ dùng để in địa chỉ, tọa độ, bản đồ và thời tiết lên ảnh.',
-    'Chúng tôi không bán dữ liệu cá nhân của bạn. Ứng dụng không có quảng cáo và không có giao dịch mua trong ứng dụng.',
+    'Không quảng cáo, không bán dữ liệu của bạn. Premium là gói thuê bao tuỳ chọn, thanh toán qua Apple; chúng tôi không thấy thẻ hay Tài khoản Apple của bạn.',
   ],
   tocTitle: 'Mục lục',
   contactLabel: 'Liên hệ',
@@ -209,7 +222,7 @@ const vi: Content = {
       id: 'intro',
       title: 'Giới thiệu',
       paragraphs: [
-        'GPS Camera ("ứng dụng", "chúng tôi") là ứng dụng iPhone thêm tem lên ảnh và video của bạn: địa chỉ, tọa độ, ngày giờ, bản đồ và thời tiết. Chính sách này giải thích ứng dụng xử lý thông tin nào, vì sao, và bạn có những lựa chọn gì.',
+        'GCamera ("ứng dụng", "chúng tôi") là ứng dụng iPhone thêm tem lên ảnh và video của bạn: địa chỉ, tọa độ, ngày giờ, bản đồ và thời tiết. Chính sách này giải thích ứng dụng xử lý thông tin nào, vì sao, và bạn có những lựa chọn gì.',
         'Khi dùng ứng dụng, bạn đồng ý với chính sách này. Nếu không đồng ý, vui lòng không dùng ứng dụng.',
       ],
     },
@@ -233,13 +246,17 @@ const vi: Content = {
           'Cài đặt và tùy chọn',
           'Lựa chọn của bạn (như mẫu tem, đơn vị và vị trí thủ công) được lưu trên máy.',
         ],
+        [
+          'Giao dịch mua',
+          'Nếu bạn đăng ký GCamera Premium, ứng dụng đọc trạng thái gói (loại gói, ngày gia hạn hoặc hết hạn) từ App Store ngay trên máy để mở khoá tính năng Premium. Một dấu nhỏ trong Keychain của iOS trên máy ghi lại việc bạn đã dùng lượt lưu miễn phí hay chưa, nên vẫn còn khi cài lại ứng dụng. Không có thông tin giao dịch nào được gửi cho chúng tôi.',
+        ],
       ],
     },
     {
       id: 'not-collected',
       title: 'Những gì chúng tôi không thu thập',
       paragraphs: [
-        'Chúng tôi không vận hành máy chủ nhận ảnh, video hay lịch sử vị trí của bạn. Chúng tôi không hỏi tên, email hay số điện thoại. Ứng dụng không có quảng cáo, không dùng công cụ phân tích hay theo dõi của bên thứ ba, và không theo dõi bạn qua ứng dụng hay trang web khác.',
+        'Chúng tôi không vận hành máy chủ nhận ảnh, video hay lịch sử vị trí của bạn. Chúng tôi không hỏi tên, email hay số điện thoại, và không bao giờ nhận thông tin thanh toán của bạn. Ứng dụng không có quảng cáo, không dùng công cụ phân tích hay theo dõi của bên thứ ba, và không theo dõi bạn qua ứng dụng hay trang web khác.',
       ],
     },
     {
@@ -248,6 +265,7 @@ const vi: Content = {
       items: [
         ['Tạo tem', 'Vị trí, thời gian và thời tiết được vẽ lên ảnh hoặc video của bạn.'],
         ['Cung cấp tính năng', 'Lưu vào Ảnh, mẫu tem, vị trí thủ công và tùy chọn của bạn.'],
+        ['Mở khoá Premium', 'Kiểm tra trạng thái gói với App Store để bật hoặc tắt tính năng Premium.'],
       ],
     },
     {
@@ -260,6 +278,10 @@ const vi: Content = {
         [
           'Apple (Bản đồ, vị trí và chuyển tọa độ thành địa chỉ)',
           'Để đổi tọa độ thành địa chỉ và hiển thị bản đồ, ứng dụng dùng các framework của Apple. Apple có thể xử lý tọa độ cho mục đích này.',
+        ],
+        [
+          'Apple (giao dịch App Store)',
+          'Gói thuê bao được mua, gia hạn, huỷ và hoàn tiền qua Tài khoản Apple của bạn. Apple xử lý thanh toán theo chính sách quyền riêng tư của Apple và chỉ cho ứng dụng biết trạng thái giao dịch.',
         ],
         [
           'Open-Meteo (thời tiết)',
@@ -291,11 +313,15 @@ const vi: Content = {
       items: [
         [
           'Quyền truy cập',
-          'Bạn có thể cho phép hoặc thu hồi quyền Vị trí, Camera, Micro và Ảnh bất cứ lúc nào tại Cài đặt iOS > GPS Camera. Một số tính năng sẽ không hoạt động nếu thiếu quyền.',
+          'Bạn có thể cho phép hoặc thu hồi quyền Vị trí, Camera, Micro và Ảnh bất cứ lúc nào tại Cài đặt iOS > GCamera. Một số tính năng sẽ không hoạt động nếu thiếu quyền.',
         ],
         [
           'Vị trí thủ công',
           'Trong Menu, bạn có thể dùng địa điểm chọn trên bản đồ, hoặc quay lại vị trí hiện tại.',
+        ],
+        [
+          'Gói thuê bao',
+          'Quản lý hoặc huỷ GCamera Premium bất cứ lúc nào tại Cài đặt iOS > tên của bạn > Đăng ký. Xoá ứng dụng không huỷ gói thuê bao.',
         ],
         [
           'Xóa dữ liệu',

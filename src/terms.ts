@@ -1,13 +1,13 @@
 import { CONTENT, type Content, type Lang } from './content'
 
 const en: Partial<Content> = {
-  tagline: 'The rules for using GPS Camera',
+  tagline: 'The rules for using GCamera',
   title: 'Terms of Use',
   summaryTitle: 'In short',
   summary: [
-    'GPS Camera is for personal use. You own the photos and videos you take.',
+    'GCamera is for personal use. You own the photos and videos you take.',
     'Stamps (location, time, weather) are informative and can be inaccurate. Do not rely on them as legal proof.',
-    'The app is free: no ads and no in-app purchases.',
+    'The app is free to download and includes one free save. GCamera Premium is an optional auto-renewing subscription.',
     'Use the app lawfully and respect other people\'s privacy.',
   ],
   sections: [
@@ -15,7 +15,7 @@ const en: Partial<Content> = {
       id: 'accept',
       title: 'Accepting these terms',
       paragraphs: [
-        'These Terms of Use ("Terms") govern your use of the GPS Camera app ("the app", "we"). By downloading or using the app you agree to them and to our Privacy Policy. If you do not agree, do not use the app.',
+        'These Terms of Use ("Terms") govern your use of the GCamera app ("the app", "we"). By downloading or using the app you agree to them and to our Privacy Policy. If you do not agree, do not use the app.',
         'You must be old enough to form a binding contract where you live (and at least 13 years old). If a parent or guardian helps you, they accept these Terms for you.',
       ],
     },
@@ -71,10 +71,35 @@ const en: Partial<Content> = {
       ],
     },
     {
+      id: 'subscriptions',
+      title: 'GCamera Premium subscriptions',
+      paragraphs: [
+        'You can use the app for free with one free save of a stamped photo. GCamera Premium unlocks unlimited photo and video saves, all stamp templates, your logo on photos, PDF reports, Photo Booth, Geotag and Before/After. It is offered as weekly, monthly and yearly auto-renewing subscriptions. Prices are shown in the app, in your local currency, before you buy.',
+      ],
+      items: [
+        ['Payment', 'Payment is charged to your Apple Account when you confirm the purchase.'],
+        [
+          'Auto-renewal',
+          'The subscription renews automatically for the same period and price unless you turn off auto-renew at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the current period ends.',
+        ],
+        [
+          'Manage and cancel',
+          'Manage or cancel in iOS Settings > your name > Subscriptions, or from Settings > Manage subscription in the app. Cancelling stops the next renewal; Premium stays active until the end of the period you paid for. Deleting the app does not cancel the subscription.',
+        ],
+        ['Switching plans', 'You can switch between weekly, monthly and yearly plans in the same place. Apple applies the change according to its subscription rules.'],
+        ['Restore', 'Use Restore in the paywall or in Settings to unlock Premium on another device with the same Apple Account.'],
+        [
+          'Refunds',
+          'Purchases are processed by Apple, and refunds are handled by Apple under its policies. You can request one at reportaproblem.apple.com. We cannot issue refunds directly.',
+        ],
+        ['Price changes', 'If the price changes, Apple will tell you in advance and, where required, ask for your consent before renewing at the new price.'],
+      ],
+    },
+    {
       id: 'ads',
       title: 'Third-party services',
       paragraphs: [
-        'The app is free and has no ads or in-app purchases. It relies on services from Apple and Open-Meteo. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
+        'The app has no ads. It relies on services from Apple (including the App Store for purchases) and Open-Meteo. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
       ],
     },
     {
@@ -95,7 +120,7 @@ const en: Partial<Content> = {
       id: 'liability',
       title: 'Limit of liability',
       paragraphs: [
-        'To the extent the law allows, we are not liable for indirect, incidental or consequential loss, or for loss of data, profit or opportunity, arising from your use of the app or from reliance on a stamp. Because the app is free, our total liability for any claim is limited to the extent the law allows. Nothing in these Terms limits liability that cannot be limited by law, and your legal rights as a consumer remain.',
+        'To the extent the law allows, we are not liable for indirect, incidental or consequential loss, or for loss of data, profit or opportunity, arising from your use of the app or from reliance on a stamp. To the extent the law allows, our total liability for any claim is limited to the amount you paid for GCamera Premium in the 12 months before the claim. Nothing in these Terms limits liability that cannot be limited by law, and your legal rights as a consumer remain.',
       ],
     },
     {
@@ -109,7 +134,7 @@ const en: Partial<Content> = {
       id: 'apple',
       title: 'Apple',
       paragraphs: [
-        'These Terms are between you and us, not Apple. Apple has no duty to provide support or maintenance for the app. If the app fails to meet a warranty, you may tell Apple to refund the purchase price, and Apple has no other warranty duty. We, not Apple, handle claims about the app, including product liability, legal compliance and intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you. You confirm that you are not in a country under a US embargo or on a US list of restricted parties.',
+        'These Terms are between you and us, not Apple. Apple has no duty to provide support or maintenance for the app. These Terms add to the Apple Standard Licensed Application End User License Agreement (EULA); if they conflict, the EULA prevails. If the app fails to meet a warranty, you may tell Apple to refund the purchase price, and Apple has no other warranty duty. We, not Apple, handle claims about the app, including product liability, legal compliance and intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you. You confirm that you are not in a country under a US embargo or on a US list of restricted parties.',
       ],
     },
     {
@@ -135,13 +160,13 @@ const en: Partial<Content> = {
 }
 
 const vi: Partial<Content> = {
-  tagline: 'Quy tắc khi sử dụng GPS Camera',
+  tagline: 'Quy tắc khi sử dụng GCamera',
   title: 'Điều khoản sử dụng',
   summaryTitle: 'Tóm tắt',
   summary: [
-    'GPS Camera dùng cho mục đích cá nhân. Ảnh và video bạn chụp thuộc về bạn.',
+    'GCamera dùng cho mục đích cá nhân. Ảnh và video bạn chụp thuộc về bạn.',
     'Tem (vị trí, thời gian, thời tiết) chỉ mang tính tham khảo và có thể sai. Đừng dùng làm bằng chứng pháp lý.',
-    'Ứng dụng miễn phí: không quảng cáo và không có giao dịch mua trong ứng dụng.',
+    'Ứng dụng tải miễn phí, có một lượt lưu miễn phí. GCamera Premium là gói thuê bao tự gia hạn, không bắt buộc.',
     'Hãy dùng ứng dụng hợp pháp và tôn trọng quyền riêng tư của người khác.',
   ],
   sections: [
@@ -149,7 +174,7 @@ const vi: Partial<Content> = {
       id: 'accept',
       title: 'Chấp nhận điều khoản',
       paragraphs: [
-        'Điều khoản sử dụng này ("Điều khoản") điều chỉnh việc bạn dùng ứng dụng GPS Camera ("ứng dụng", "chúng tôi"). Khi tải hoặc dùng ứng dụng, bạn đồng ý với Điều khoản này và Chính sách quyền riêng tư. Nếu không đồng ý, vui lòng không dùng ứng dụng.',
+        'Điều khoản sử dụng này ("Điều khoản") điều chỉnh việc bạn dùng ứng dụng GCamera ("ứng dụng", "chúng tôi"). Khi tải hoặc dùng ứng dụng, bạn đồng ý với Điều khoản này và Chính sách quyền riêng tư. Nếu không đồng ý, vui lòng không dùng ứng dụng.',
         'Bạn phải đủ tuổi giao kết hợp đồng theo luật nơi bạn sống (và từ 13 tuổi trở lên). Nếu cha mẹ hoặc người giám hộ giúp bạn, họ chấp nhận Điều khoản này thay bạn.',
       ],
     },
@@ -205,10 +230,35 @@ const vi: Partial<Content> = {
       ],
     },
     {
+      id: 'subscriptions',
+      title: 'Gói thuê bao GCamera Premium',
+      paragraphs: [
+        'Bạn có thể dùng ứng dụng miễn phí với một lượt lưu ảnh có tem. GCamera Premium mở khoá lưu ảnh và video không giới hạn, mọi mẫu tem, logo của bạn trên ảnh, báo cáo PDF, Photo Booth, Gắn GPS và Trước/Sau. Gói được cung cấp theo tuần, tháng và năm, tự động gia hạn. Giá hiển thị trong ứng dụng, theo tiền tệ nơi bạn ở, trước khi bạn mua.',
+      ],
+      items: [
+        ['Thanh toán', 'Tiền được trừ vào Tài khoản Apple khi bạn xác nhận mua.'],
+        [
+          'Tự động gia hạn',
+          'Gói tự gia hạn với cùng kỳ hạn và giá, trừ khi bạn tắt tự động gia hạn ít nhất 24 giờ trước khi kỳ hiện tại kết thúc. Tài khoản của bạn bị tính phí gia hạn trong vòng 24 giờ trước khi kỳ hiện tại kết thúc.',
+        ],
+        [
+          'Quản lý và huỷ',
+          'Quản lý hoặc huỷ tại Cài đặt iOS > tên của bạn > Đăng ký, hoặc trong ứng dụng tại Cài đặt > Quản lý gói. Huỷ sẽ dừng lần gia hạn tiếp theo; Premium vẫn dùng được đến hết kỳ đã trả. Xoá ứng dụng không huỷ gói.',
+        ],
+        ['Đổi gói', 'Bạn có thể đổi giữa gói tuần, tháng và năm ở cùng chỗ đó. Apple áp dụng thay đổi theo quy tắc thuê bao của Apple.'],
+        ['Khôi phục', 'Dùng nút Khôi phục trong màn Premium hoặc trong Cài đặt để mở khoá Premium trên máy khác cùng Tài khoản Apple.'],
+        [
+          'Hoàn tiền',
+          'Giao dịch do Apple xử lý, và việc hoàn tiền do Apple quyết định theo chính sách của Apple. Bạn có thể yêu cầu tại reportaproblem.apple.com. Chúng tôi không thể hoàn tiền trực tiếp.',
+        ],
+        ['Thay đổi giá', 'Nếu giá thay đổi, Apple sẽ báo trước và, khi cần, hỏi bạn đồng ý trước khi gia hạn với giá mới.'],
+      ],
+    },
+    {
       id: 'ads',
       title: 'Dịch vụ của bên thứ ba',
       paragraphs: [
-        'Ứng dụng miễn phí, không có quảng cáo và không có giao dịch mua trong ứng dụng. Ứng dụng dùng dịch vụ của Apple và Open-Meteo. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
+        'Ứng dụng không có quảng cáo. Ứng dụng dùng dịch vụ của Apple (kể cả App Store cho giao dịch mua) và Open-Meteo. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
       ],
     },
     {
@@ -229,7 +279,7 @@ const vi: Partial<Content> = {
       id: 'liability',
       title: 'Giới hạn trách nhiệm',
       paragraphs: [
-        'Trong phạm vi luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp, ngẫu nhiên hay hệ quả, hoặc mất dữ liệu, lợi nhuận, cơ hội, phát sinh từ việc bạn dùng ứng dụng hoặc tin vào tem. Vì ứng dụng miễn phí, tổng trách nhiệm của chúng tôi cho mọi khiếu nại được giới hạn trong phạm vi luật cho phép. Không điều nào trong Điều khoản này giới hạn trách nhiệm mà luật không cho phép giới hạn, và quyền người tiêu dùng của bạn vẫn được giữ nguyên.',
+        'Trong phạm vi luật cho phép, chúng tôi không chịu trách nhiệm về thiệt hại gián tiếp, ngẫu nhiên hay hệ quả, hoặc mất dữ liệu, lợi nhuận, cơ hội, phát sinh từ việc bạn dùng ứng dụng hoặc tin vào tem. Trong phạm vi luật cho phép, tổng trách nhiệm của chúng tôi cho mọi khiếu nại giới hạn ở số tiền bạn đã trả cho GCamera Premium trong 12 tháng trước khi khiếu nại. Không điều nào trong Điều khoản này giới hạn trách nhiệm mà luật không cho phép giới hạn, và quyền người tiêu dùng của bạn vẫn được giữ nguyên.',
       ],
     },
     {
@@ -243,7 +293,7 @@ const vi: Partial<Content> = {
       id: 'apple',
       title: 'Apple',
       paragraphs: [
-        'Điều khoản này là giữa bạn và chúng tôi, không phải Apple. Apple không có nghĩa vụ hỗ trợ hay bảo trì ứng dụng. Nếu ứng dụng không đáp ứng một bảo đảm, bạn có thể yêu cầu Apple hoàn lại giá mua, và Apple không có nghĩa vụ bảo hành nào khác. Chúng tôi, không phải Apple, xử lý các khiếu nại về ứng dụng, gồm trách nhiệm sản phẩm, tuân thủ pháp luật và sở hữu trí tuệ. Apple và các công ty con là bên thụ hưởng thứ ba của Điều khoản này và có thể thực thi chúng đối với bạn. Bạn xác nhận mình không ở quốc gia bị Hoa Kỳ cấm vận hay nằm trong danh sách bên bị hạn chế của Hoa Kỳ.',
+        'Điều khoản này là giữa bạn và chúng tôi, không phải Apple. Apple không có nghĩa vụ hỗ trợ hay bảo trì ứng dụng. Điều khoản này bổ sung cho Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple (EULA); nếu có mâu thuẫn, EULA được ưu tiên. Nếu ứng dụng không đáp ứng một bảo đảm, bạn có thể yêu cầu Apple hoàn lại giá mua, và Apple không có nghĩa vụ bảo hành nào khác. Chúng tôi, không phải Apple, xử lý các khiếu nại về ứng dụng, gồm trách nhiệm sản phẩm, tuân thủ pháp luật và sở hữu trí tuệ. Apple và các công ty con là bên thụ hưởng thứ ba của Điều khoản này và có thể thực thi chúng đối với bạn. Bạn xác nhận mình không ở quốc gia bị Hoa Kỳ cấm vận hay nằm trong danh sách bên bị hạn chế của Hoa Kỳ.',
       ],
     },
     {
