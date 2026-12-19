@@ -5,7 +5,7 @@ export const CONFIG = {
   appName: 'GCamera',
   contactEmail: 'cindypittman597304@gmail.com',
   contactPhone: '+84385514788',
-  lastUpdated: '2026-12-09',
+  lastUpdated: '2026-12-20',
 }
 
 export interface Section {
@@ -42,8 +42,8 @@ const en: Content = {
   summary: [
     'No account or sign-in. We do not collect your name, email or phone number.',
     'Your photos and videos stay on your device, in your Photos library.',
-    'Your location is used only to print the address, coordinates, map and weather on your pictures.',
-    'No ads, and we do not sell your data. Premium is an optional subscription paid through Apple; we never see your card or Apple Account.',
+    'Your GPS location is used only to print the address, coordinates, map and weather on your pictures.',
+    'No ads, and we do not sell your data. From version 2.0.0 we use Google Firebase to understand how the app is used; it never receives your photos, videos or GPS location. Premium is an optional subscription paid through Apple; we never see your card or Apple Account.',
   ],
   tocTitle: 'Contents',
   contactLabel: 'Contact',
@@ -84,7 +84,11 @@ const en: Content = {
         ],
         [
           'Purchases',
-          'If you subscribe to GCamera Premium, the app reads your subscription status (plan, renewal or expiry date) from the App Store on your device to unlock Premium features. A small marker in the iOS Keychain on your device records whether you have used your one free save, so it is kept if you reinstall the app. Nothing about your purchase is sent to us.',
+          'If you subscribe to GCamera Premium, the app reads your subscription status (plan, renewal or expiry date) from the App Store on your device to unlock Premium features. A small marker in the iOS Keychain on your device records whether you have used your one free save, so it is kept if you reinstall the app. From version 2.0.0, the plan and price are also recorded in Google Firebase. We never receive your card details.',
+        ],
+        [
+          'Usage data',
+          'From version 2.0.0, Google Firebase receives an app installation ID, how you use app features, device model, system version, language, approximate location derived from your IP address, diagnostic data and subscription purchases. It does not receive your photos, videos, stamps or GPS coordinates.',
         ],
       ],
     },
@@ -92,7 +96,7 @@ const en: Content = {
       id: 'not-collected',
       title: 'What we do not collect',
       paragraphs: [
-        'We do not run servers that receive your photos, videos or location history. We do not ask for your name, email or phone number, and we never receive your payment details. The app has no advertising and no third-party analytics or tracking tools, and it does not track you across other apps or websites.',
+        'We do not run servers that receive your photos, videos or location history. We do not ask for your name, email or phone number, and we never receive your payment details. The app shows no ads and does not track you across other apps or websites. The usage data described above is not linked to your identity.',
       ],
     },
     {
@@ -102,6 +106,7 @@ const en: Content = {
         ['Create the stamp', 'Location, time and weather are drawn onto your photo or video.'],
         ['Provide features', 'Saving to Photos, templates, manual location and your preferences.'],
         ['Unlock Premium', 'Check your subscription status with the App Store to turn Premium features on or off.'],
+        ['Improve the app', 'Understand which features are used, find problems and change app settings remotely through Google Firebase.'],
       ],
     },
     {
@@ -121,7 +126,15 @@ const en: Content = {
         ],
         [
           'Open-Meteo (weather)',
-          'To show the weather on your stamp, the app sends your approximate coordinates (rounded to about 11 meters) to Open-Meteo.com and receives the current temperature, conditions, humidity and wind. No other identifier is sent. Weather data by Open-Meteo.com.',
+          'To show the weather on your stamp, the app sends your coordinates (accurate to about 11 meters) to Open-Meteo.com and receives the current temperature, conditions, humidity and wind. No name or identifier is sent, but Open-Meteo can see your IP address. Open-Meteo states that its server logs, which may contain coordinates, are deleted after 90 days. Weather data by Open-Meteo.com.',
+        ],
+        [
+          'Google Firebase (usage data, from version 2.0.0)',
+          'The app uses Google Firebase (Analytics, Remote Config, Installations and Cloud Messaging), run by Google under its privacy policy: https://policies.google.com/privacy.',
+        ],
+        [
+          'Google and AppsFlyer components (from version 2.0.0)',
+          'The app contains advertising and attribution components from Google and AppsFlyer. They are not used to show ads or track you in this version, but may contact their servers to download settings, which reveals your IP address.',
         ],
         [
           'Network check',
@@ -140,7 +153,7 @@ const en: Content = {
       id: 'storage',
       title: 'Storage and retention',
       paragraphs: [
-        'Your pictures and settings are stored on your device. We keep no copy. They stay until you delete them or delete the app. Photos you saved to your Photos library are managed by iOS and, if you use iCloud Photos, by Apple under your iCloud settings.',
+        'Your pictures and settings are stored on your device. We keep no copy. They stay until you delete them or delete the app. Usage data is kept in Google Firebase for the period set in our Firebase account. Photos you saved to your Photos library are managed by iOS and, if you use iCloud Photos, by Apple under your iCloud settings.',
       ],
     },
     {
@@ -165,7 +178,7 @@ const en: Content = {
         ],
         [
           'Your rights',
-          'Because we do not hold personal data about you, there is usually nothing for us to access, correct or erase. If your local law (such as GDPR or CCPA) gives you rights, contact us and we will help.',
+          'We do not hold your name, contact details, photos or location history, and usage data is not linked to your identity. If your local law (such as GDPR or CCPA) gives you rights, contact us and we will help.',
         ],
       ],
     },
@@ -180,7 +193,7 @@ const en: Content = {
       id: 'security',
       title: 'Security',
       paragraphs: [
-        'Data stays on your device and is protected by iOS security features. Network requests use encrypted connections (HTTPS). No method is perfectly secure, but we limit what the app handles to what is needed.',
+        'Your photos, videos and settings stay on your device and are protected by iOS security features. Network requests use encrypted connections (HTTPS). No method is perfectly secure, but we limit what the app handles to what is needed.',
       ],
     },
     {
@@ -206,8 +219,8 @@ const vi: Content = {
   summary: [
     'Không cần tài khoản hay đăng nhập. Chúng tôi không thu thập tên, email hay số điện thoại.',
     'Ảnh và video của bạn nằm trên máy, trong thư viện Ảnh.',
-    'Vị trí chỉ dùng để in địa chỉ, tọa độ, bản đồ và thời tiết lên ảnh.',
-    'Không quảng cáo, không bán dữ liệu của bạn. Premium là gói thuê bao tuỳ chọn, thanh toán qua Apple; chúng tôi không thấy thẻ hay Tài khoản Apple của bạn.',
+    'Vị trí GPS chỉ dùng để in địa chỉ, tọa độ, bản đồ và thời tiết lên ảnh.',
+    'Không quảng cáo, không bán dữ liệu của bạn. Từ phiên bản 2.0.0, chúng tôi dùng Google Firebase để biết ứng dụng được dùng ra sao; Firebase không nhận ảnh, video hay vị trí GPS của bạn. Premium là gói thuê bao tuỳ chọn, thanh toán qua Apple; chúng tôi không thấy thẻ hay Tài khoản Apple của bạn.',
   ],
   tocTitle: 'Mục lục',
   contactLabel: 'Liên hệ',
@@ -248,7 +261,11 @@ const vi: Content = {
         ],
         [
           'Giao dịch mua',
-          'Nếu bạn đăng ký GCamera Premium, ứng dụng đọc trạng thái gói (loại gói, ngày gia hạn hoặc hết hạn) từ App Store ngay trên máy để mở khoá tính năng Premium. Một dấu nhỏ trong Keychain của iOS trên máy ghi lại việc bạn đã dùng lượt lưu miễn phí hay chưa, nên vẫn còn khi cài lại ứng dụng. Không có thông tin giao dịch nào được gửi cho chúng tôi.',
+          'Nếu bạn đăng ký GCamera Premium, ứng dụng đọc trạng thái gói (loại gói, ngày gia hạn hoặc hết hạn) từ App Store ngay trên máy để mở khoá tính năng Premium. Một dấu nhỏ trong Keychain của iOS trên máy ghi lại việc bạn đã dùng lượt lưu miễn phí hay chưa, nên vẫn còn khi cài lại ứng dụng. Từ phiên bản 2.0.0, loại gói và giá cũng được ghi nhận trong Google Firebase. Chúng tôi không bao giờ nhận thông tin thẻ của bạn.',
+        ],
+        [
+          'Dữ liệu sử dụng',
+          'Từ phiên bản 2.0.0, Google Firebase nhận mã lượt cài ứng dụng, cách bạn dùng các tính năng, loại máy, phiên bản hệ điều hành, ngôn ngữ, vị trí gần đúng suy từ địa chỉ IP, dữ liệu chẩn đoán và giao dịch mua gói. Firebase không nhận ảnh, video, tem hay tọa độ GPS của bạn.',
         ],
       ],
     },
@@ -256,7 +273,7 @@ const vi: Content = {
       id: 'not-collected',
       title: 'Những gì chúng tôi không thu thập',
       paragraphs: [
-        'Chúng tôi không vận hành máy chủ nhận ảnh, video hay lịch sử vị trí của bạn. Chúng tôi không hỏi tên, email hay số điện thoại, và không bao giờ nhận thông tin thanh toán của bạn. Ứng dụng không có quảng cáo, không dùng công cụ phân tích hay theo dõi của bên thứ ba, và không theo dõi bạn qua ứng dụng hay trang web khác.',
+        'Chúng tôi không vận hành máy chủ nhận ảnh, video hay lịch sử vị trí của bạn. Chúng tôi không hỏi tên, email hay số điện thoại, và không bao giờ nhận thông tin thanh toán của bạn. Ứng dụng không hiện quảng cáo và không theo dõi bạn qua ứng dụng hay trang web khác. Dữ liệu sử dụng nêu ở trên không gắn với danh tính của bạn.',
       ],
     },
     {
@@ -266,6 +283,7 @@ const vi: Content = {
         ['Tạo tem', 'Vị trí, thời gian và thời tiết được vẽ lên ảnh hoặc video của bạn.'],
         ['Cung cấp tính năng', 'Lưu vào Ảnh, mẫu tem, vị trí thủ công và tùy chọn của bạn.'],
         ['Mở khoá Premium', 'Kiểm tra trạng thái gói với App Store để bật hoặc tắt tính năng Premium.'],
+        ['Cải thiện ứng dụng', 'Biết tính năng nào được dùng, tìm lỗi và thay đổi cấu hình ứng dụng từ xa qua Google Firebase.'],
       ],
     },
     {
@@ -285,7 +303,15 @@ const vi: Content = {
         ],
         [
           'Open-Meteo (thời tiết)',
-          'Để hiện thời tiết trên tem, ứng dụng gửi tọa độ gần đúng của bạn (làm tròn khoảng 11 mét) tới Open-Meteo.com và nhận về nhiệt độ, tình trạng, độ ẩm và gió hiện tại. Không gửi mã định danh nào khác. Weather data by Open-Meteo.com.',
+          'Để hiện thời tiết trên tem, ứng dụng gửi tọa độ của bạn (chính xác khoảng 11 mét) tới Open-Meteo.com và nhận về nhiệt độ, tình trạng, độ ẩm và gió hiện tại. Ứng dụng không gửi tên hay mã định danh nào, nhưng Open-Meteo thấy được địa chỉ IP của bạn. Theo Open-Meteo, nhật ký máy chủ của họ có thể chứa tọa độ và được xoá sau 90 ngày. Weather data by Open-Meteo.com.',
+        ],
+        [
+          'Google Firebase (dữ liệu sử dụng, từ phiên bản 2.0.0)',
+          'Ứng dụng dùng Google Firebase (Analytics, Remote Config, Installations và Cloud Messaging) do Google vận hành theo chính sách của Google: https://policies.google.com/privacy.',
+        ],
+        [
+          'Thành phần của Google và AppsFlyer (từ phiên bản 2.0.0)',
+          'Ứng dụng có sẵn thành phần quảng cáo và đo lường của Google và AppsFlyer. Phiên bản này không dùng chúng để hiện quảng cáo hay theo dõi bạn, nhưng chúng có thể kết nối tới máy chủ để tải cấu hình, khi đó máy chủ thấy địa chỉ IP của bạn.',
         ],
         [
           'Kiểm tra mạng',
@@ -304,7 +330,7 @@ const vi: Content = {
       id: 'storage',
       title: 'Lưu trữ và thời gian giữ',
       paragraphs: [
-        'Ảnh và cài đặt được lưu trên máy của bạn. Chúng tôi không giữ bản sao nào. Dữ liệu tồn tại cho đến khi bạn xóa chúng hoặc xóa ứng dụng. Ảnh đã lưu vào thư viện Ảnh do iOS quản lý và, nếu bạn dùng Ảnh iCloud, do Apple quản lý theo cài đặt iCloud của bạn.',
+        'Ảnh và cài đặt được lưu trên máy của bạn. Chúng tôi không giữ bản sao nào. Dữ liệu tồn tại cho đến khi bạn xóa chúng hoặc xóa ứng dụng. Dữ liệu sử dụng được giữ trong Google Firebase theo thời hạn đặt trong tài khoản Firebase của chúng tôi. Ảnh đã lưu vào thư viện Ảnh do iOS quản lý và, nếu bạn dùng Ảnh iCloud, do Apple quản lý theo cài đặt iCloud của bạn.',
       ],
     },
     {
@@ -329,7 +355,7 @@ const vi: Content = {
         ],
         [
           'Quyền của bạn',
-          'Vì chúng tôi không giữ dữ liệu cá nhân của bạn nên thường không có gì để truy cập, sửa hay xóa. Nếu luật nơi bạn ở (như GDPR hoặc CCPA) cho bạn quyền, hãy liên hệ và chúng tôi sẽ hỗ trợ.',
+          'Chúng tôi không giữ tên, thông tin liên hệ, ảnh hay lịch sử vị trí của bạn, và dữ liệu sử dụng không gắn với danh tính của bạn. Nếu luật nơi bạn ở (như GDPR hoặc CCPA) cho bạn quyền, hãy liên hệ và chúng tôi sẽ hỗ trợ.',
         ],
       ],
     },
@@ -344,7 +370,7 @@ const vi: Content = {
       id: 'security',
       title: 'Bảo mật',
       paragraphs: [
-        'Dữ liệu nằm trên máy và được bảo vệ bởi các tính năng bảo mật của iOS. Các yêu cầu mạng dùng kết nối mã hóa (HTTPS). Không phương pháp nào an toàn tuyệt đối, nhưng chúng tôi giới hạn dữ liệu ứng dụng xử lý ở mức cần thiết.',
+        'Ảnh, video và cài đặt nằm trên máy và được bảo vệ bởi các tính năng bảo mật của iOS. Các yêu cầu mạng dùng kết nối mã hóa (HTTPS). Không phương pháp nào an toàn tuyệt đối, nhưng chúng tôi giới hạn dữ liệu ứng dụng xử lý ở mức cần thiết.',
       ],
     },
     {

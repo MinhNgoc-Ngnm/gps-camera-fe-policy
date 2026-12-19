@@ -99,7 +99,7 @@ const en: Partial<Content> = {
       id: 'ads',
       title: 'Third-party services',
       paragraphs: [
-        'The app has no ads. It relies on services from Apple (including the App Store for purchases) and Open-Meteo. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
+        'The app has no ads. It relies on services from Apple (including the App Store for purchases), Open-Meteo and Google Firebase. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
       ],
     },
     {
@@ -258,7 +258,7 @@ const vi: Partial<Content> = {
       id: 'ads',
       title: 'Dịch vụ của bên thứ ba',
       paragraphs: [
-        'Ứng dụng không có quảng cáo. Ứng dụng dùng dịch vụ của Apple (kể cả App Store cho giao dịch mua) và Open-Meteo. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
+        'Ứng dụng không có quảng cáo. Ứng dụng dùng dịch vụ của Apple (kể cả App Store cho giao dịch mua), Open-Meteo và Google Firebase. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
       ],
     },
     {
