@@ -7,7 +7,7 @@ const en: Partial<Content> = {
   summary: [
     'GCamera is for personal use. You own the photos and videos you take.',
     'Stamps (location, time, weather) are informative and can be inaccurate. Do not rely on them as legal proof.',
-    'The app is free to download and includes one free save. GCamera Premium is an optional auto-renewing subscription.',
+    'The app is free to download. From version 2.0.2 the free version shows ads. GCamera Premium is an optional auto-renewing subscription.',
     'Use the app lawfully and respect other people\'s privacy.',
   ],
   sections: [
@@ -74,7 +74,7 @@ const en: Partial<Content> = {
       id: 'subscriptions',
       title: 'GCamera Premium subscriptions',
       paragraphs: [
-        'You can use the app for free with one free save of a stamped photo. GCamera Premium unlocks unlimited photo and video saves, all stamp templates, your logo on photos, PDF reports, Photo Booth, Geotag and Before/After. It is offered as weekly, monthly and yearly auto-renewing subscriptions. Prices are shown in the app, in your local currency, before you buy.',
+        'From version 2.0.2 you can try and preview every feature for free, with ads; saving and sharing need GCamera Premium. Earlier versions include one free save and have no ads. GCamera Premium has no ads and unlocks unlimited photo and video saves, all stamp templates, your logo on photos, PDF reports, Photo Booth, Geotag and Before/After. It is offered as weekly, monthly and yearly auto-renewing subscriptions. Prices are shown in the app, in your local currency, before you buy.',
       ],
       items: [
         ['Payment', 'Payment is charged to your Apple Account when you confirm the purchase.'],
@@ -99,7 +99,7 @@ const en: Partial<Content> = {
       id: 'ads',
       title: 'Third-party services',
       paragraphs: [
-        'The app has no ads. It relies on services from Apple (including the App Store for purchases), Open-Meteo and Google Firebase. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
+        'From version 2.0.2 the free version shows ads from partners; Premium does not. The app relies on services from Apple (including the App Store for purchases), Open-Meteo and some other partners. We do not control these services and are not responsible for their content, availability or practices. See our Privacy Policy for details.',
       ],
     },
     {
@@ -166,7 +166,7 @@ const vi: Partial<Content> = {
   summary: [
     'GCamera dùng cho mục đích cá nhân. Ảnh và video bạn chụp thuộc về bạn.',
     'Tem (vị trí, thời gian, thời tiết) chỉ mang tính tham khảo và có thể sai. Đừng dùng làm bằng chứng pháp lý.',
-    'Ứng dụng tải miễn phí, có một lượt lưu miễn phí. GCamera Premium là gói thuê bao tự gia hạn, không bắt buộc.',
+    'Ứng dụng tải miễn phí. Từ phiên bản 2.0.2, bản miễn phí có quảng cáo. GCamera Premium là gói thuê bao tự gia hạn, không bắt buộc.',
     'Hãy dùng ứng dụng hợp pháp và tôn trọng quyền riêng tư của người khác.',
   ],
   sections: [
@@ -233,7 +233,7 @@ const vi: Partial<Content> = {
       id: 'subscriptions',
       title: 'Gói thuê bao GCamera Premium',
       paragraphs: [
-        'Bạn có thể dùng ứng dụng miễn phí với một lượt lưu ảnh có tem. GCamera Premium mở khoá lưu ảnh và video không giới hạn, mọi mẫu tem, logo của bạn trên ảnh, báo cáo PDF, Photo Booth, Gắn GPS và Trước/Sau. Gói được cung cấp theo tuần, tháng và năm, tự động gia hạn. Giá hiển thị trong ứng dụng, theo tiền tệ nơi bạn ở, trước khi bạn mua.',
+        'Từ phiên bản 2.0.2, bạn có thể thử và xem trước miễn phí mọi tính năng, có quảng cáo; lưu và chia sẻ cần GCamera Premium. Các phiên bản trước có một lượt lưu miễn phí và không có quảng cáo. GCamera Premium không có quảng cáo và mở khoá lưu ảnh và video không giới hạn, mọi mẫu tem, logo của bạn trên ảnh, báo cáo PDF, Photo Booth, Gắn GPS và Trước/Sau. Gói được cung cấp theo tuần, tháng và năm, tự động gia hạn. Giá hiển thị trong ứng dụng, theo tiền tệ nơi bạn ở, trước khi bạn mua.',
       ],
       items: [
         ['Thanh toán', 'Tiền được trừ vào Tài khoản Apple khi bạn xác nhận mua.'],
@@ -258,7 +258,7 @@ const vi: Partial<Content> = {
       id: 'ads',
       title: 'Dịch vụ của bên thứ ba',
       paragraphs: [
-        'Ứng dụng không có quảng cáo. Ứng dụng dùng dịch vụ của Apple (kể cả App Store cho giao dịch mua), Open-Meteo và Google Firebase. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
+        'Từ phiên bản 2.0.2, bản miễn phí có quảng cáo của đối tác; Premium thì không. Ứng dụng dùng dịch vụ của Apple (kể cả App Store cho giao dịch mua), Open-Meteo và một số đối tác khác. Chúng tôi không kiểm soát các dịch vụ này và không chịu trách nhiệm về nội dung, tính sẵn sàng hay cách làm của họ. Xem Chính sách quyền riêng tư để biết chi tiết.',
       ],
     },
     {
